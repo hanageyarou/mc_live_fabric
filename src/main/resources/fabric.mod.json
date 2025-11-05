@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "livestatus",
+	"version": "${version}",
+	"name": "Live Status",
+	"description": "Toggle live streaming status with /live command",
+	"authors": [
+		"haganeyarou"
+	],
+	"contact": {
+		"homepage": "https://github.com/haganeyarou/mc_live_fabric"
+	},
+	"license": "WTFPL",
+	"icon": "assets/livestatus/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.housushigen.livestatus.LiveStatusMod"
+		]
+	},
+	"mixins": [
+		"livestatus.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
